@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-10-30 16:26 HKT",
+  "built": "2026-12-01 20:41 HKT",
   "source": "Bai-Juyi-Experiment-Record-Sheet.xlsx",
   "sha256": "0e34335594878f1ae69ab48a742cfebaf0309937dff196cc7815b34464dca85d",
   "summaryCheck": {
@@ -2253,10 +2253,10 @@
    "roundADate": "27 Oct 2026, 12:24 HKT",
    "roundBDate": "27 Oct 2026, 12:24 HKT",
    "sourcesGiven": "Each poem's full text (chinese-poetry 全唐詩, without Bai's own notes); 舊唐書 卷一百六十六 (元稹、白居易傳, Wikisource); CBDB: Bai Juyi's 27 postings and his full list of 389 social associations. No 箋校 content.",
-   "checkingDates": "27 Oct 2026 (箋校 entries read and verdicts given); 30 Oct 2026 (five entries checked again by the student)",
+   "checkingDates": "27 Oct 2026 (箋校 entries read and verdicts given); 30 Oct 2026 (five entries checked again by the student); 1 Dec 2026 (the student read the 箋校 note lines for three more entries)",
    "note": "Both rounds were run, 箋校 was read and the verdicts were given by Claude Code (Anthropic) on the student's instruction. The answers are recorded exactly as the model gave them. An earlier run that day was discarded unused: its prompts gave 元稹, the answer to entry 1, as the example of an answer.",
    "roles": {
-    "student": "Checked five entries (29, 9, 20, 26, 1) in 箋校 on 30 Oct 2026 HKT, reading each page in the 汇典 database; Claude Code opened the pages and explained how an entry is laid out. Agreed with all ten verdicts, corrected the 箋校 reading recorded for entry 29, and added notes to entries 26 and 29.",
+    "student": "Checked five entries (29, 9, 20, 26, 1) in 箋校 on 30 Oct 2026 HKT, reading each page in the 汇典 database; Claude Code opened the pages and explained how an entry is laid out. Agreed with all ten verdicts, corrected the 箋校 reading recorded for entry 29, and added notes to entries 26 and 29. On 1 Dec 2026 HKT, read the 箋校 note lines for the three wrong Round B answers (entries 8, 14, 23) as the database shows them in its search results, not the full pages. The notes name the same people as the record, so those six verdicts held too.",
     "claudeCode": "On the student's instruction: ran Rounds A and B (GPT-6.1-terra through the Codex CLI); read 箋校 for columns J and N-Q; gave the verdicts in K and L by the rule in test-runs/fill_verdicts.py; added the evidence status in R and S by the rule in test-runs/add_evidence_status.py (30 Oct 2026 HKT); built the website.",
     "studentChecks": [
      {
@@ -2293,6 +2293,27 @@
       "locate": "卷一·34–35",
       "found": "元稹, named in the 箋 (his bamboo poem, which this poem answers, and his demotion to 江陵 in 810) without a separate note on 元九. Claude Code pointed out where.",
       "result": "Agrees with both verdicts."
+     },
+     {
+      "n": 8,
+      "address": "楊六",
+      "locate": "卷三十四·2287",
+      "found": "Note line 〔楊六尚書〕楊汝士, in the note to 和楊六尚書喜兩弟漢公轉吳興…. Read on 1 Dec 2026 in the search results, not on the full page.",
+      "result": "Agrees with both verdicts. The page number is the one recorded on 27 Oct."
+     },
+     {
+      "n": 14,
+      "address": "崔二十二",
+      "locate": "卷十六·971",
+      "found": "Note line 〔崔二十二使君〕崔韶, in the note to 東南行一百韻…. Read on 1 Dec 2026 in the search results, not on the full page.",
+      "result": "Agrees with both verdicts. The page number is the one recorded on 27 Oct."
+     },
+     {
+      "n": 23,
+      "address": "崔二十四",
+      "locate": "卷三十二·2122",
+      "found": "Note line 〔崔二十四常侍〕崔咸，字重易, in the note to 哭崔二十四常侍. Read on 1 Dec 2026 in the search results, not on the full page.",
+      "result": "Agrees with both verdicts. The page number is the one recorded on 27 Oct."
      }
     ]
    }
